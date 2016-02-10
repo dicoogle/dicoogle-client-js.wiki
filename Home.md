@@ -1,5 +1,5 @@
 Welcome to the JavaScript Dicoogle Client wiki!
 
-- [Documentation]
+- [[Documentation]]
 
-- [Roadmap]
+- [[Roadmap]]
