@@ -1,1 +1,5 @@
-Welcome to the dicoogle-client-js wiki!
+Welcome to the JavaScript Dicoogle Client wiki!
+
+- [Documentation]
+
+- [Roadmap]
