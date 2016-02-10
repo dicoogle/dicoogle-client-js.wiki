@@ -1,5 +1,4 @@
 # Dicoogle Client API
-
 ## Classes
 
 <dl>
@@ -209,7 +208,6 @@ Request that the file at the given URI is unindexed. The operation, unlike index
 
 <a name="DicoogleAccess+remove"></a>
 ### dicoogleAccess.remove(uri, callback)
-remove(uri, callback)
 Request that the file at the given URI is permanently removed. The operation, unlike index(), is not recursive.
 Indices will not be updated, hence the files should be unindexed manually if so is intended.
 
@@ -222,7 +220,6 @@ Indices will not be updated, hence the files should be unindexed manually if so 
 
 <a name="DicoogleAccess+getVersion"></a>
 ### dicoogleAccess.getVersion(callback)
-getVersion(callback)
 Retrieve the running Dicoogle version.
 Indices will not be updated, hence the files should be unindexed manually if so is intended.
 
@@ -234,7 +231,6 @@ Indices will not be updated, hence the files should be unindexed manually if so 
 
 <a name="DicoogleAccess+getToken"></a>
 ### dicoogleAccess.getToken() ⇒ <code>string</code>
-getToken()
 Retrieve the authentication token. This token is ephemeral and may expire after some time.
 This method is synchronous.
 
@@ -242,19 +238,17 @@ This method is synchronous.
 **Returns**: <code>string</code> - the user's current authentication token  
 <a name="DicoogleAccess+setToken"></a>
 ### dicoogleAccess.setToken(token)
-setToken(token)
-Assing the module's session token, used only for restoring previous (but recent) sessions.
+Assign the module's session token, used only for restoring previous (but recent) sessions.
 This method is synchronous.
 
 **Kind**: instance method of <code>[DicoogleAccess](#DicoogleAccess)</code>  
 
 | Param | Type | Description |
 | --- | --- | --- |
-| token | <code>string</code> | the same user's token of a previous token |
+| token | <code>string</code> | the same user's token of a previous session |
 
 <a name="DicoogleAccess+isAuthenticated"></a>
 ### dicoogleAccess.isAuthenticated() ⇒ <code>boolean</code>
-isAuthenticated()
 Check whether the user is authenticated to the server. Authenticated clients will hold an
 authentication token.
 
@@ -262,21 +256,18 @@ authentication token.
 **Returns**: <code>boolean</code> - whether the user is authenticated to not.  
 <a name="DicoogleAccess+getUsername"></a>
 ### dicoogleAccess.getUsername() ⇒ <code>string</code>
-getUsername()
 Get the user name of the currently authenticated user.
 
 **Kind**: instance method of <code>[DicoogleAccess](#DicoogleAccess)</code>  
 **Returns**: <code>string</code> - the unique user name  
 <a name="DicoogleAccess+getRoles"></a>
 ### dicoogleAccess.getRoles() ⇒ <code>Array.&lt;string&gt;</code>
-getRoles()
 Get the names of the roles assigned to this user.
 
 **Kind**: instance method of <code>[DicoogleAccess](#DicoogleAccess)</code>  
 **Returns**: <code>Array.&lt;string&gt;</code> - an array of role names, null if the user is not authenticated  
 <a name="DicoogleAccess+login"></a>
 ### dicoogleAccess.login(username, password, [callback])
-login(username, password, callback)
 Manually log in to Dicoogle using the given credentials.
 
 **Kind**: instance method of <code>[DicoogleAccess](#DicoogleAccess)</code>  
@@ -289,7 +280,6 @@ Manually log in to Dicoogle using the given credentials.
 
 <a name="DicoogleAccess+logout"></a>
 ### dicoogleAccess.logout(callback)
-logout(callback)
 Log out from the server.
 
 **Kind**: instance method of <code>[DicoogleAccess](#DicoogleAccess)</code>  
@@ -300,7 +290,6 @@ Log out from the server.
 
 <a name="DicoogleAccess+request"></a>
 ### dicoogleAccess.request(method, uri, [options], callback)
-request(method, uri[, options], callback)
 Perform a generic request to Dicoogle's services. Users of this method can invoke any REST
 service exposed by Dicoogle, including those from plugins.
 
@@ -375,3 +364,4 @@ Object type for containing Dicoogle client options.
 | password | <code>password</code> | The user's password for authentication. |
 | token | <code>string</code> | The same user's token of a previous token, used only for restoring previous (but recent) sessions. |
 | secure | <code>boolean</code> | Whether to use HTTPS instead of HTTP, if no scheme is specified in the url. |
+
