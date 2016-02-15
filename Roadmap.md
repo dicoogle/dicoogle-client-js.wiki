@@ -1,11 +1,5 @@
-Features for the next minor version:
+Features for future minor releases:
 
- * [ ] Implement indexer settings read/write methods: `/management/settings/index/*`
-
-Features for future releases:
-
- * [ ] Standardize Dicoogle error type
- * [ ] Allow generic data in `request` to be passed as the request body
  * [ ] Implement DICOM service activation/deactivation
  * [ ] Implement Web UI plugin information: `/webui`
  * Other Dicoogle settings: 
@@ -13,3 +7,9 @@ Features for future releases:
     - [ ] DICOM Query: `/management/settings/dicom/query`
     - [ ] DICOM Storage: `/management/settings/dicom/storage`
     - [ ] AETitle: `/management/settings/dicom`
+
+Features for future major releases:
+
+ * [ ] Standardize Dicoogle error type
+ * [ ] Allow generic data in `request` to be passed as the request body
+ * [ ] (under review) Categorize methods into namespaces.
