@@ -4,7 +4,8 @@ Features for the next minor version:
 
 Features for future releases:
 
- * [ ] Allow generic data in `request` to be passed as the request body.
+ * [ ] Standardize Dicoogle error type
+ * [ ] Allow generic data in `request` to be passed as the request body
  * [ ] Implement DICOM service activation/deactivation
  * [ ] Implement Web UI plugin information: `/webui`
  * Other Dicoogle settings: 
