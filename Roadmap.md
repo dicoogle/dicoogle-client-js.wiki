@@ -12,4 +12,4 @@ Features for future major releases:
 
  * [ ] Standardize Dicoogle error type
  * [ ] Allow generic data in `request` to be passed as the request body
- * [ ] (under review) Categorize methods into namespaces.
+ * [ ] Categorize methods into namespaces. _(under review)_
