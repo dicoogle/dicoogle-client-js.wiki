@@ -14,3 +14,4 @@ Features for future major releases:
  * [ ] Standardize Dicoogle error type
  * [ ] Allow generic data in `request` to be passed as the request body
  * [ ] Categorize methods into namespaces. _(under review)_
+ * [ ] Improve authentication handling: auto-login, session expiration handlers?
