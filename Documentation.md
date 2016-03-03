@@ -53,7 +53,7 @@ Send a REST request to the service</p>
 ## Typedefs
 
 <dl>
-<dt><del><a href="#SearchOptions">SearchOptions</a> : <code>Object</code></del></dt>
+<dt><a href="#SearchOptions">SearchOptions</a> : <code>Object</code></dt>
 <dd></dd>
 <dt><a href="#SearchOutcome">SearchOutcome</a> : <code>Object</code></dt>
 <dd></dd>
@@ -67,7 +67,7 @@ Send a REST request to the service</p>
 <dd></dd>
 <dt><a href="#TaskInfo">TaskInfo</a> : <code>Object</code></dt>
 <dd></dd>
-<dt><del><a href="#DicoogleClientOptions">DicoogleClientOptions</a> : <code>Object</code></del></dt>
+<dt><a href="#DicoogleClientOptions">DicoogleClientOptions</a> : <code>Object</code></dt>
 <dd><p>Object type for containing Dicoogle client options.</p>
 </dd>
 </dl>
@@ -443,8 +443,7 @@ Send a REST request to the service
 | [formData] | <code>Object</code> | the form data |
 
 <a name="SearchOptions"></a>
-## ~~SearchOptions : <code>Object</code>~~
-***Deprecated***
+## SearchOptions : <code>Object</code>
 
 **Kind**: global typedef  
 
@@ -452,7 +451,7 @@ Send a REST request to the service
 | --- | --- | --- |
 | [keyword] | <code>boolean</code> | force whether the query is keyword-based, defaults to automatic detection |
 | [provider] | <code>string</code> &#124; <code>Array.&lt;string&gt;</code> | an array of query provider names, or a string of a provider, defaults to the server's default query provider(s) |
-| [dim] | <code>boolean</code> | return the results as a DICOM Object Model tree (Patients -> Studies -> Series -> Instances), false by default |
+| ~~[dim]~~ | <code>boolean</code> | (**deprecated**, please use `searchDIM` instead) return the results as a DICOM Object Model tree (Patients -> Studies -> Series -> Instances) |
 
 <a name="SearchOutcome"></a>
 ## SearchOutcome : <code>Object</code>
@@ -524,8 +523,7 @@ Send a REST request to the service
 | nErrors | <code>number</code> | only if complete; the number of indexation errors |
 
 <a name="DicoogleClientOptions"></a>
-## ~~DicoogleClientOptions : <code>Object</code>~~
-***Deprecated***
+## DicoogleClientOptions : <code>Object</code>
 
 Object type for containing Dicoogle client options.
 
