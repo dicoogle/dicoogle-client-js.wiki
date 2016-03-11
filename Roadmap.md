@@ -8,6 +8,7 @@ Features for future minor releases:
     - [ ] DICOM Query/Retrieve (set): `/management/settings/dicom/query`
     - [ ] DICOM Storage (set): `/management/settings/dicom/storage`
     - [x] AETitle: `/management/settings/dicom`
+    - [ ] Remote DICOM Storage Servers: `/management/settings/storage/dicom`
 
 Features for future major releases:
 
