@@ -2,12 +2,12 @@ Features for future minor releases:
 
  * [ ] Implement DICOM service activation/deactivation
  * [ ] Implement Web UI plugin information: `/webui`
- * [ ] Provide TypeScript typings
+ * [x] Provide TypeScript typings
  * Other Dicoogle settings: 
-    - [ ] Transfer Options: `/management/settings/transfer`
+    - [x] Transfer Options: `/management/settings/transfer`
     - [ ] DICOM Query: `/management/settings/dicom/query`
     - [ ] DICOM Storage: `/management/settings/dicom/storage`
-    - [ ] AETitle: `/management/settings/dicom`
+    - [x] AETitle: `/management/settings/dicom`
 
 Features for future major releases:
 
