@@ -5,7 +5,7 @@ Features for future minor releases:
  * [x] Provide TypeScript typings
  * Other Dicoogle settings: 
     - [x] Transfer Options: `/management/settings/transfer`
-    - [ ] DICOM Query/Retrievev (set): `/management/settings/dicom/query`
+    - [ ] DICOM Query/Retrieve (set): `/management/settings/dicom/query`
     - [ ] DICOM Storage (set): `/management/settings/dicom/storage`
     - [x] AETitle: `/management/settings/dicom`
 
