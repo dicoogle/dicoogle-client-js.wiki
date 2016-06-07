@@ -3,7 +3,8 @@ Features for future minor releases:
  * [ ] Implement Web UI plugin information: `/webui`
  * [ ] Obtain URLs to image previews: `/dic2png`
  * Other Dicoogle settings:
-    - [ ] DICOM Storage (set): `/management/settings/dicom/storage`
+    - [ ] DICOM Query/Retrieve (set port,autostart): `/management/settings/dicom/query`
+    - [ ] DICOM Storage (set port,autostart): `/management/settings/dicom/storage`
     - [ ] Remote DICOM Storage Servers: `/management/settings/storage/dicom`
 
 Features for future major releases:
